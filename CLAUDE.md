@@ -13,7 +13,7 @@ App web mobile-first que analisa fotos de refeições com Claude e estima calori
 `npm run dev` (usa `--webpack`), `npm run build`, `npm start`. Não há testes. Verifique com `npx tsc --noEmit` e `npm run build`.
 
 ## Ambiente (`.env`, veja `.env.example`)
-`ANTHROPIC_API_KEY`, `ANTHROPIC_MODEL`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` (só no servidor).
+`ANTHROPIC_API_KEY`, `ANTHROPIC_MODEL`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` (só no servidor), `APP_CODE` (código de acesso à análise de fotos; vazio desliga, veja `lib/app-code.ts`).
 
 ## Regras (veja `tasks/lessons.md`)
 - Ao mudar o status ou o corpo de uma rota, revise todos os `fetch` dela e garanta `if (!r.ok)` antes do `json()`. Teste a UI com o backend falhando.
